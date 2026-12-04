@@ -39,7 +39,7 @@
     "prepack": "npm run build"
   },
   "devDependencies": {
-    "@milkdown/kit": "^7.23.0",
+    "@milkdown/kit": "^7.23.1",
     "esbuild": "^0.28.2"
   },
   "keywords": [
@@ -55,7 +55,7 @@
   },
   "dependencies": {
     "markdown-it": "^15.0.3",
-    "sanitize-html": "^2.18.1",
+    "sanitize-html": "^2.18.2",
     "yaml": "^2.9.1"
   }
 }
